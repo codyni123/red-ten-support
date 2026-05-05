@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Red Ten — Support</title>
+<meta name="description" content="Support for Red Ten, the six-player team card game on iOS.">
+<style>
+  :root {
+    --bg: #0d0608;
+    --fg: #f4ecec;
+    --muted: rgba(244, 236, 236, 0.62);
+    --accent: #d4a64a;
+    --red: #c03b3b;
+    --card: rgba(255, 255, 255, 0.04);
+    --border: rgba(255, 255, 255, 0.08);
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Text", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.55;
+  }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 48px 24px 64px;
+  }
+  .wrap {
+    width: 100%;
+    max-width: 600px;
+  }
+  .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 28px;
+  }
+  .logo .ten {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 60px;
+    border: 2px solid var(--red);
+    border-radius: 8px;
+    background: rgba(192, 59, 59, 0.08);
+    color: var(--red);
+    font-weight: 800;
+    font-size: 20px;
+    letter-spacing: -0.5px;
+  }
+  .logo .name {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+  }
+  h1 {
+    font-size: 38px;
+    line-height: 1.15;
+    letter-spacing: -0.8px;
+    margin: 0 0 12px;
+    font-weight: 800;
+  }
+  .lede {
+    color: var(--muted);
+    font-size: 17px;
+    margin: 0 0 36px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 22px 22px 18px;
+    margin-bottom: 18px;
+  }
+  .card h2 {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 10px;
+  }
+  .card p {
+    margin: 0 0 6px;
+    color: var(--fg);
+  }
+  .card p.muted {
+    color: var(--muted);
+    font-size: 15px;
+  }
+  a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(212, 166, 74, 0.3);
+    transition: border-color 120ms ease;
+  }
+  a:hover {
+    border-bottom-color: var(--accent);
+  }
+  .email {
+    display: inline-block;
+    font-size: 19px;
+    font-weight: 600;
+    margin-top: 4px;
+  }
+  footer {
+    margin-top: 40px;
+    color: var(--muted);
+    font-size: 13px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="logo">
+      <span class="ten">10</span>
+      <span class="name">Red Ten</span>
+    </div>
+
+    <h1>Support</h1>
+    <p class="lede">Questions, bug reports, feedback — I read every message.</p>
+
+    <div class="card">
+      <h2>Contact</h2>
+      <p>Email is the fastest way to reach me.</p>
+      <a class="email" href="mailto:codyni123@gmail.com">codyni123@gmail.com</a>
+    </div>
+
+    <div class="card">
+      <h2>Common questions</h2>
+      <p><strong>How do I start a game?</strong></p>
+      <p class="muted">Tap Play on the home screen and pick any difficulty. No account required for solo training.</p>
+      <p style="margin-top: 14px"><strong>Do I need to sign in?</strong></p>
+      <p class="muted">Sign in with Apple is optional. It unlocks cross-device stats and private rooms with friends.</p>
+      <p style="margin-top: 14px"><strong>How do private rooms work?</strong></p>
+      <p class="muted">Create a room, share the six-character code with friends, and empty seats fill in with AI.</p>
+      <p style="margin-top: 14px"><strong>Where do I see the rules?</strong></p>
+      <p class="muted">In-app: Settings → App → Rules. There&rsquo;s also a hand cheat sheet on the game screen.</p>
+    </div>
+
+    <div class="card">
+      <h2>Reporting a bug</h2>
+      <p class="muted">Include your iPhone model, iOS version, and what you were doing when it happened. Screenshots help.</p>
+    </div>
+
+    <footer>
+      &copy; 2026 Red Ten. Made with care.
+    </footer>
+  </div>
+</body>
+</html>
